@@ -1,0 +1,1 @@
+export const backendURL = "http://online-grocery-server.vercel.app";
